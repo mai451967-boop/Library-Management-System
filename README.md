@@ -6,7 +6,7 @@ A simple, menu-driven C++ console application developed for the **Faculty of Com
 
 ## Team Members
 * **Mai Elsayed Abdelmoneim Elsayed** – ID: `26030225`
-* **Minna Ibrahim Hussin Abdelhamed Alaam** – ID: `26030203`
+* **Menna Ibrahim Hussin Abdelhamed Alaam** – ID: `26030203`
 * **Haya Tarek Diab Salama Elsabbah** – ID: `26030065`
 * **Mariam Medhat Abdullah Hassan boray** – ID: `26030358`
 
