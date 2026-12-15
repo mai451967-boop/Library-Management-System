@@ -5,10 +5,10 @@ A simple, menu-driven C++ console application developed for the **Faculty of Com
 ---
 
 ## Team Members
-* **Mai Elsayed Abdelmoneim Elsayed** – ID: `26030225`
-* **Menna Ibrahim Hussin Abdelhamed Alaam** – ID: `26030203`
-* **Haya Tarek Diab Salama Elsabbah** – ID: `26030065`
-* **Mariam Medhat Abdullah Hassan boray** – ID: `26030358`
+* **Mai Elsayed Abdelmoneim Elsayed** 
+* **Menna Ibrahim Hussin Abdelhamed Alaam** 
+* **Haya Tarek Diab Salama Elsabbah** 
+* **Mariam Medhat Abdullah Hassan boray** 
 
 ---
 
